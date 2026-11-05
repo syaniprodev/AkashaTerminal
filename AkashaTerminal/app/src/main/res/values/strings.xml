@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Akasha Terminal</string>
+    <string name="accessibility_service_description">Akasha Terminal membutuhkan Accessibility Service untuk menjalankan otomatisasi di aplikasi lain di HP kamu.</string>
+</resources>
