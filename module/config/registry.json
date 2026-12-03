@@ -1,0 +1,42 @@
+{
+  "tweaks": [
+    {"id":"cpu.governor","risk":"risky","page":"perf","default":"schedutil","handler":"cpu"},
+    {"id":"cpu.iosched","risk":"risky","page":"perf","default":"cfq","handler":"cpu"},
+    {"id":"cpu.limit","risk":"risky","page":"perf","default":"100","handler":"cpu"},
+    {"id":"cpu.freq.a76","risk":"risky","page":"perf","default":"min 800 max 2200","handler":"cpu"},
+    {"id":"cpu.freq.a55","risk":"risky","page":"perf","default":"min 500 max 2000","handler":"cpu"},
+    {"id":"cpu.core","risk":"risky","page":"perf","default":"on","handler":"cpu"},
+    {"id":"cpubw.freq","risk":"risky","page":"perf","default":"min 1070 max 2130","handler":"cpu"},
+
+    {"id":"gpu.freq","risk":"risky","page":"perf","default":"min 300 max 1000","handler":"gpu"},
+    {"id":"gpu.limit","risk":"risky","page":"perf","default":"100","handler":"gpu"},
+    {"id":"gpu.governor","risk":"risky","page":"perf","default":"performance","handler":"gpu"},
+
+    {"id":"zram.size","risk":"risky","page":"zram","default":"2048","handler":"ramzram"},
+    {"id":"zram.alg","risk":"risky","page":"zram","default":"lz4","handler":"ramzram"},
+    {"id":"zram.first","risk":"safe","page":"zram","default":"1","handler":"ramzram"},
+    {"id":"vm.swappiness","risk":"risky","page":"zram","default":"60","handler":"ramzram"},
+    {"id":"vm.vfs_cache","risk":"risky","page":"zram","default":"70","handler":"ramzram"},
+    {"id":"swapfile.on","risk":"risky","page":"zram","default":"0","handler":"ramzram"},
+    {"id":"swapfile.size","risk":"risky","page":"zram","default":"2048","handler":"ramzram"},
+    {"id":"ram.clean","risk":"safe","page":"zram","default":"","handler":"ramzram"},
+
+    {"id":"bat.bypass","risk":"risky","page":"bat","default":"0","handler":"battery"},
+    {"id":"bat.cutoff","risk":"risky","page":"bat","default":"100","handler":"battery"},
+
+    {"id":"net.tcp","risk":"risky","page":"net","default":"cubic","handler":"network"},
+    {"id":"net.ecn","risk":"safe","page":"net","default":"2","handler":"network"},
+    {"id":"net.mtu","risk":"risky","page":"net","default":"1500","handler":"network"},
+    {"id":"net.dns","risk":"safe","page":"net","default":"Otomatis","handler":"network"},
+    {"id":"net.saver","risk":"safe","page":"net","default":"0","handler":"network"},
+    {"id":"net.scan","risk":"safe","page":"net","default":"0","handler":"network"},
+    {"id":"net.wifi.owarm","risk":"safe","page":"net","default":"0","handler":"network"},
+
+    {"id":"thermal.hotplug","risk":"risky","page":"perf","default":"enabled","handler":"thermal"},
+    {"id":"thermal.limit","risk":"risky","page":"perf","default":"0","handler":"thermal"},
+
+    {"id":"core.boot_apply","risk":"safe","page":"set","default":"1","handler":"games"},
+    {"id":"game.profile","risk":"safe","page":"perf","default":"","handler":"games"},
+    {"id":"game.foreground","risk":"safe","page":"perf","default":"","handler":"games"}
+  ]
+}

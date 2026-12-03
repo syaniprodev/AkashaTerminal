@@ -1,0 +1,7 @@
+{
+  "apps": [
+    {"pkg":"com.mobile.legends","label":"Mobile Legends","cpuMin":"100","cpuMax":"100","gpuMax":"100","gov":"performance","gpuGov":"performance"},
+    {"pkg":"com.garena.game.codm","label":"Call of Duty Mobile","cpuMin":"100","cpuMax":"100","gpuMax":"100","gov":"performance","gpuGov":"performance"},
+    {"pkg":"com.miHoYo.GenshinImpact","label":"Genshin Impact","cpuMin":"100","cpuMax":"100","gpuMax":"90","gov":"performance","gpuGov":"performance"}
+  ]
+}

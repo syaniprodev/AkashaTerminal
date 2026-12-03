@@ -1,0 +1,22 @@
+#!/sbin/sh
+
+#################
+# Initialization
+#################
+
+# Loading utility functions (stub: real installer is provided by
+# KernelSU / Magisk / APatch which replaces this file at flash time).
+#
+# Args: $1 = recovery stage, $2 = zip fd/side, $3 = module install dir.
+
+ui_print() { echo "$1"; }
+require_size() { :; }
+check_env() { :; }
+extract() { :; }
+
+case "$1" in
+  stage) exit 0 ;;
+esac
+
+ui_print "Akasha Terminal module — use KernelSU / Magisk / APatch to install."
+exit 1

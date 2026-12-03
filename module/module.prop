@@ -1,0 +1,6 @@
+id=akasha-terminal
+name=Akasha Terminal
+version=v0.1.0
+versionCode=1
+author=hyv
+description=CPU/GPU/Thermal/RAM-ZRAM/Battery/Network/Per-game tweaks with real-time monitor. Shell-only (no native binaries). Companion APK: hyv.akasha.terminal. Ported tweaks, reimplemented — no files copied from other modules.

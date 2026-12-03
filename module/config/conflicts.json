@@ -1,0 +1,5 @@
+[
+  {"id":"azenith","note":"overlapping CPU/thermal tweaks"},
+  {"id":"uperf","note":"overlapping CPU scheduler tweaks"},
+  {"id":"thermal_disabler","note":"thermal bypass conflicts"}
+]
